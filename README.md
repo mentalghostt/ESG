@@ -1,4 +1,3 @@
-# ecostandart
 Video overview of large commercial web app (i can't show code because NDA and project already handed over to the client)
 
 https://github.com/user-attachments/assets/bf1ae248-0769-40df-8ff5-db614b08e88e
